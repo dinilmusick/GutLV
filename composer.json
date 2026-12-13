@@ -1,0 +1,27 @@
+{
+  "name": "ultrst-armada/gutlv",
+  "description": "GutLV global utilities for Laravel/PHP applications",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "GutLV\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2",
+    "illuminate/support": "^11.0|^12.0"
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "0.1.x-dev"
+    },
+    "laravel": {
+      "providers": [
+        "GutLV\\GutLVServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
